@@ -1,0 +1,13 @@
+# データ・モデル・提出ファイル
+*.csv
+*.zip
+*.parquet
+data/
+submit/
+models/
+*.pkl
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.env
