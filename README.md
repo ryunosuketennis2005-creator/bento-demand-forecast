@@ -39,3 +39,11 @@ SIGNATE お弁当の需要予測 練習・検証メモ
 ## 構成
 - `notebooks/` ：探索的データ分析（EDA）、ベースライン、特徴量・モデル検証のノートブック
 - `README.md` ：本ドキュメント
+
+## EDA（探索的データ分析）
+
+- 対象データは平日（月〜金）中心で、土日レコードは確認されていません。
+- 曜日平均では月曜が最も高く木曜が最も低いものの、全体の差は比較的小さく、日単位の変動やイベント・メニュー要因の影響が疑われます。
+
+![Daily Bento Sales](images/y_timeseries.png)
+![Mean Bento Sales by Day of Week](images/y_by_dayofweek.png)
